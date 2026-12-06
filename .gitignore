@@ -12,13 +12,16 @@ __pycache__/
 
 # Large datasets
 vehicles.csv
+cleaned_vehicles.csv
 data/raw/
 data/processed/
+processed_data/
 
 # Environment variables
 .env
 
 # Trained models
+models/
 *.pkl
 *.joblib
 
